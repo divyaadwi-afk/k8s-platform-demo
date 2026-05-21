@@ -1,6 +1,6 @@
 # Kubernetes Platform Demo
 
-This repository is a production-style, beginner-friendly Kubernetes platform demo for a DevOps portfolio. It deploys a simple NGINX application with best-practice manifests, Helm chart basics, automation scripts, and horizontal autoscaling.
+This repository is a production-style, beginner-friendly Kubernetes platform demo. It deploys a NGINX application with best-practice manifests, Helm chart basics, automation scripts, and horizontal autoscaling.
 
 ## What is included
 - `namespace.yaml` — dedicated namespace `demo-platform`.
