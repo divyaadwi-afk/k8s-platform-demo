@@ -1,0 +1,5 @@
+1. Get the application URL by running these commands:
+
+  NOTE: If you installed an ingress controller and set `ingress.host` in values, point that host to the ingress address.
+
+  kubectl get svc --selector=app.kubernetes.io/name=k8s-platform-demo -o wide

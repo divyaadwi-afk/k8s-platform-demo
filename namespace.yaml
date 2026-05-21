@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: demo-platform
+  labels:
+    app.kubernetes.io/name: k8s-platform-demo
+    environment: demo
+
+

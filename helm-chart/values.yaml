@@ -1,0 +1,37 @@
+replicaCount: 2
+
+image:
+  repository: nginx
+  tag: 1.24-alpine
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
+
+resources:
+  requests:
+    cpu: "100m"
+    memory: "128Mi"
+  limits:
+    cpu: "500m"
+    memory: "512Mi"
+
+ingress:
+  enabled: true
+  host: demo.local
+
+# app-level values used in the template configmap/secret
+appName: k8s-platform-demo
+appEnv: demo
+welcomeMessage: "Welcome to the NGINX demo platform"
+
+secret:
+  basicUser: admin
+  basicPassword: securepass
+
+hpa:
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 50
+

@@ -1,0 +1,9 @@
+{{- $fullName := include "k8s-platform-demo.fullname" . -}}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ $fullName }}-config
+data:
+  APP_NAME: "{{ .Values.appName }}"
+  APP_ENV: "{{ .Values.appEnv }}"
+  WELCOME_MESSAGE: "{{ .Values.welcomeMessage }}"

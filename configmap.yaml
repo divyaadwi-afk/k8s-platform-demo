@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+	name: nginx-config
+	namespace: demo-platform
+data:
+	# simple environment-style config that nginx can read via envFrom
+	APP_NAME: "k8s-platform-demo"
+	APP_ENV: "demo"
+	WELCOME_MESSAGE: "Welcome to the NGINX demo platform"
+
